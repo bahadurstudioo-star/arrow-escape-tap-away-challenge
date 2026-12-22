@@ -1,0 +1,6 @@
+{
+  "name": "Arrow Escape – Tap Away Challenge",
+  "description": "A tactile 2D tap-away arrow puzzle game with 520+ solvable levels, daily challenges, locked arrows, moving obstacles, unlockable themes, and local progress saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
